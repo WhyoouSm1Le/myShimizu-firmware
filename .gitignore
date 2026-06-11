@@ -1,0 +1,5 @@
+secret.h
+
+# Folder build
+build/
+.local.properties
