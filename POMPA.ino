@@ -61,7 +61,7 @@ void loop() {
       
       json.get(jsonData, "status");
       
-      if (jsonData.success && jsonData.type == "bool") {
+      if (jsonData.success && (jsonData.type == "boolean" || jsonData.type == "bool")) {
         bool currentPumpStatus = jsonData.boolValue;
 
         if (currentPumpStatus != lastPumpStatus) {
